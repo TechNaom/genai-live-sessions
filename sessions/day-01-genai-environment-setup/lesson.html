@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Day 01: GenAI Environment Setup — GenAI Live Sessions</title>
+<meta name="description" content="Install VS Code, integrate GitHub Copilot and Claude, create your first project, and watch four small apps get built live from prompts alone.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body data-active-day="day-01">
+<button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle day list" aria-expanded="false">☰ Days</button>
+<aside id="day-sidebar" class="sidebar" data-root="../../" aria-label="Day navigation"></aside>
+<div class="sidebar-scrim" id="sidebar-scrim"></div>
+
+<header class="top-bar">
+  <div class="page">
+    <a href="../../index.html" class="brand">🚀 GenAI Live Sessions</a>
+    <nav>
+      <a href="../../index.html">All Days</a>
+      <a href="https://github.com/TechNaom/genai-for-everyone">Full Course</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page">
+
+  <p><a href="../../index.html">&larr; Back to all days</a></p>
+
+  <div class="page-meta">
+    <span class="chapter-badge">Day 01</span>
+    <span class="badge-difficulty">Beginner</span>
+    <span class="reading-time">60 min live session</span>
+  </div>
+  <h1>GenAI Environment Setup</h1>
+  <p><em>Every session after this one assumes you have a working, AI-integrated coding setup. Today we fix that once, together &mdash; VS Code, GitHub Copilot, and Claude, wired in and ready &mdash; then watch four small apps get built live from prompts alone, before you write a line of code yourself.</em></p>
+
+  <div class="lesson-hero">
+    <h2>Session details</h2>
+    <ul>
+      <li><strong>Date:</strong> Saturday, August 8, 2026</li>
+      <li><strong>Time:</strong> 8:00 PM &ndash; 9:00 PM (IST)</li>
+      <li><strong>Session link:</strong> <a href="https://teams.live.com/meet/9372379829086?p=49TlwioXHWnPIKboHS">Join on Microsoft Teams</a></li>
+    </ul>
+  </div>
+
+  <nav class="page-toc" aria-label="On this page">
+    <span class="toc-label">On this page</span>
+    <a href="#install-vscode">1. Installing VS Code</a>
+    <a href="#integrate-copilot">2. Integrating GitHub Copilot</a>
+    <a href="#integrate-claude">3. Integrating Claude (and other models)</a>
+    <a href="#create-project">4. Creating a project in VS Code</a>
+    <a href="#live-prompts">5. Live build &mdash; prompts, not code</a>
+  </nav>
+
+  <div class="hook">
+    We don't write code by hand today. We wire up the tools, then watch prompts turn into working apps live &mdash; so you know exactly what to expect when you start building yourself in the next session.
+  </div>
+
+  <div class="subtopic" id="install-vscode">
+    <span class="subtopic-label">Part 1 of 5</span>
+    <h2>1. Installing VS Code</h2>
+    <div class="lesson-stack">
+      <div class="lesson-pill">At a glance</div>
+      <ul class="lesson-bullets">
+        <li>VS Code is a free, cross-platform code editor &mdash; not the same as the full Visual Studio IDE (Windows-only, much heavier).</li>
+        <li>Download: <a href="https://code.visualstudio.com/download">code.visualstudio.com/download</a></li>
+        <li>Windows: run the <code>.exe</code> installer, accept defaults, check "Add to PATH" if offered.</li>
+        <li>macOS: unzip and drag <code>Visual Studio Code.app</code> into <code>Applications</code>.</li>
+        <li>Linux: use the <code>.deb</code>/<code>.rpm</code> package, or <code>sudo snap install --classic code</code> on Ubuntu.</li>
+      </ul>
+    </div>
+    <div class="lesson-note">
+      <strong>Checkpoint:</strong> confirm VS Code actually opens before moving on &mdash; that's the only thing this step requires.
+    </div>
+  </div>
+
+  <div class="subtopic" id="integrate-copilot">
+    <span class="subtopic-label">Part 2 of 5</span>
+    <h2>2. Integrating GitHub Copilot</h2>
+    <div class="what-is">
+      <span class="label">What is... GitHub Copilot?</span>
+      An AI pair-programmer built into VS Code as an extension &mdash; it suggests code inline as you type and can hold a full chat conversation about your codebase.
+    </div>
+    <div class="lesson-stack">
+      <div class="lesson-pill">Steps</div>
+      <ul class="lesson-bullets">
+        <li>Open Extensions (<code>Ctrl+Shift+X</code> / <code>Cmd+Shift+X</code>) &rarr; search <strong>"GitHub Copilot"</strong> &rarr; Install (pulls in Copilot Chat too).</li>
+        <li>Click <strong>Sign in to GitHub</strong> and authorize in the browser tab that opens.</li>
+        <li>Need access? Free individual tier: <a href="https://github.com/settings/copilot">github.com/settings/copilot</a> &middot; Students/OSS maintainers: <a href="https://education.github.com/pack">GitHub Student Developer Pack</a></li>
+        <li>Test it: type <code># function that reverses a string</code> in any file and wait for a greyed-out suggestion, then press <code>Tab</code> to accept.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="subtopic" id="integrate-claude">
+    <span class="subtopic-label">Part 3 of 5</span>
+    <h2>3. Integrating Claude (and other models)</h2>
+    <p>Copilot is one model provider &mdash; it doesn't have to be your only one. VS Code lets you bring in other models side by side, including Claude, so you can compare and choose per task.</p>
+
+    <div class="lesson-stack">
+      <div class="lesson-pill">Option A &mdash; Claude Code (recommended)</div>
+      <ul class="lesson-bullets">
+        <li>Extensions &rarr; search <strong>"Claude Code"</strong> &rarr; Install.</li>
+        <li>Sign in with your Claude.ai account or an API key from <a href="https://console.anthropic.com">console.anthropic.com</a>.</li>
+        <li>Open the Claude Code panel from the sidebar &mdash; a full agentic assistant that can read, edit, and run code across your project.</li>
+      </ul>
+    </div>
+
+    <div class="lesson-stack">
+      <div class="lesson-pill">Option B &mdash; Copilot Chat's model picker</div>
+      <ul class="lesson-bullets">
+        <li>Open Copilot Chat &rarr; click the model dropdown at the bottom of the chat box &rarr; switch models (Claude, GPT-family, Gemini, etc.), depending on your plan.</li>
+      </ul>
+    </div>
+
+    <div class="lesson-note">
+      <strong>Why bother with more than one model?</strong> Models differ in style, strengths, and cost &mdash; one might plan better, another writes terser code, another is cheaper at scale. Today is just about having the door open.
+    </div>
+  </div>
+
+  <div class="subtopic" id="create-project">
+    <span class="subtopic-label">Part 4 of 5</span>
+    <h2>4. Creating a project in VS Code</h2>
+    <div class="lesson-stack">
+      <div class="lesson-pill">Steps</div>
+      <ul class="lesson-bullets">
+        <li>Create/pick a folder, e.g. <code>genai-setup-day</code>.</li>
+        <li><strong>File &rarr; Open Folder...</strong> and select it &mdash; that folder is now your VS Code "project."</li>
+        <li>Open the integrated terminal (<code>Ctrl+`</code>) &mdash; it runs inside your project folder by default.</li>
+      </ul>
+    </div>
+    <div class="lesson-note">
+      That's it &mdash; there's no separate "create project" wizard required to get started.
+    </div>
+  </div>
+
+  <div class="subtopic" id="live-prompts">
+    <span class="subtopic-label">Part 5 of 5</span>
+    <h2>5. Live build &mdash; prompts, not code</h2>
+    <p>For the rest of the session, we write prompts and watch a model turn them into small working apps live. Each prompt states <strong>what to build</strong>, <strong>how it should behave</strong>, and <strong>what "done" looks like</strong>. Watch for the gap between the first draft and a fully correct one &mdash; that gap is the most useful thing to notice all session.</p>
+
+    <div class="code-window">
+      <div class="code-window-bar">
+        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+        <span class="filename">prompt-1-number-guessing-game.txt</span>
+      </div>
+      <pre><code>Write a Python command-line number guessing game. The program picks a
+random number between 1 and 100. The player guesses repeatedly; after
+each guess, tell them "too high" or "too low". When they guess
+correctly, print how many guesses it took and end the program. Handle
+non-numeric input without crashing.</code></pre>
+    </div>
+
+    <div class="code-window">
+      <div class="code-window-bar">
+        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+        <span class="filename">prompt-2-todo-list.txt</span>
+      </div>
+      <pre><code>Write a Python command-line to-do list app. Support adding a task,
+listing all tasks with numbers, and marking a task as done by its
+number. Persist tasks to a local JSON file so the list survives
+restarting the program. Show a simple menu each time it runs.</code></pre>
+    </div>
+
+    <div class="code-window">
+      <div class="code-window-bar">
+        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+        <span class="filename">prompt-3-word-counter.txt</span>
+      </div>
+      <pre><code>Write a Python script that takes a block of text (either pasted in or
+read from a .txt file passed as a command-line argument) and prints:
+total word count, total character count (excluding spaces), and the 5
+most frequently used words with their counts. Ignore case and
+punctuation when counting words.</code></pre>
+    </div>
+
+    <div class="code-window">
+      <div class="code-window-bar">
+        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+        <span class="filename">prompt-4-unit-converter.txt</span>
+      </div>
+      <pre><code>Write a Python command-line unit converter that supports converting
+between: kilometers and miles, kilograms and pounds, and Celsius and
+Fahrenheit. Let the user pick a conversion from a menu, enter a value,
+and see the result rounded to 2 decimal places. Loop until the user
+chooses to exit.</code></pre>
+    </div>
+  </div>
+
+  <h2>Key takeaways</h2>
+  <ul class="lesson-bullets">
+    <li>VS Code is the shared editor for the whole series &mdash; everything else installs on top of it.</li>
+    <li>Copilot and Claude Code both install as VS Code extensions, authenticated via GitHub / Anthropic accounts, and can run side by side.</li>
+    <li>You're not locked into one model &mdash; the Copilot Chat model picker and dedicated extensions both let you bring in multiple providers.</li>
+    <li>A VS Code "project" is just an opened folder.</li>
+    <li>A good live prompt states what to build, how it should behave, and what "done" looks like.</li>
+  </ul>
+
+  <h2>What's next</h2>
+  <p>Day 02 picks up from a working environment &mdash; check the <a href="../../index.html">day list</a> for the next session as it's published.</p>
+
+</main>
+
+<script src="../../assets/days-data.js"></script>
+<script src="../../assets/progress.js"></script>
+<script src="../../assets/sidebar.js"></script>
+</body>
+</html>

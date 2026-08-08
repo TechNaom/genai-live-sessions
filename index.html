@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GenAI Live Sessions — Day-by-Day Session Content</title>
+<meta name="description" content="Day-by-day content for the GenAI live session series — session recaps, setup guides, links, and the exact live-build prompts run each session.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle day list" aria-expanded="false">☰ Days</button>
+<aside id="day-sidebar" class="sidebar" data-root="" aria-label="Day navigation"></aside>
+<div class="sidebar-scrim" id="sidebar-scrim"></div>
+
+<header class="top-bar">
+  <div class="page">
+    <a href="index.html" class="brand">🚀 GenAI Live Sessions</a>
+    <nav>
+      <a href="https://github.com/TechNaom/genai-for-everyone">Full Course</a>
+      <a href="https://github.com/TechNaom/genai-live-sessions">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="page">
+    <span class="hero-eyebrow">✨ Live &middot; Free &middot; Session by Session</span>
+    <h1>Every live session, written up the day it happens.</h1>
+    <p class="lede">
+      No slides to hunt for, no "I missed the link." Each session gets a page here:
+      what we covered, every link used, the exact setup steps, and the live prompts
+      run on screen — so you can replay a session or catch up on one you missed.
+    </p>
+    <div class="hero-badges">
+      <span>🔗 Session links included</span>
+      <span>🛠️ Step-by-step setup</span>
+      <span>💬 Exact live prompts</span>
+      <span>$0 cost, ever</span>
+    </div>
+    <a href="sessions/day-01-genai-environment-setup/lesson.html" class="btn-primary">Start Day 01 →</a>
+    <a href="https://github.com/TechNaom/genai-for-everyone" class="btn-secondary">View the full course</a>
+
+    <div class="hero-stats">
+      <div><strong>1</strong><span>day live</span></div>
+      <div><strong>$0</strong><span>cost, ever</span></div>
+    </div>
+  </div>
+</section>
+
+<main class="page">
+
+  <h2>What each day's page includes</h2>
+  <div class="feature-grid">
+    <div class="feature-card">
+      <span class="icon">🔗</span>
+      <h3>Session link &amp; time</h3>
+      <p>The meeting link and IST time for that day, right at the top.</p>
+    </div>
+    <div class="feature-card">
+      <span class="icon">🛠️</span>
+      <h3>Setup, step by step</h3>
+      <p>Every tool install and integration walked through in order — no assumed prior steps.</p>
+    </div>
+    <div class="feature-card">
+      <span class="icon">💬</span>
+      <h3>The exact live prompts</h3>
+      <p>Copy the same prompts run on screen and try them yourself, in your own editor.</p>
+    </div>
+    <div class="feature-card">
+      <span class="icon">📌</span>
+      <h3>Recap &amp; what's next</h3>
+      <p>Key takeaways and a pointer to the next day, so the series reads as one thread.</p>
+    </div>
+  </div>
+
+  <h2>Days</h2>
+  <div id="day-list"></div>
+
+</main>
+
+<script src="assets/days-data.js"></script>
+<script src="assets/progress.js"></script>
+<script src="assets/sidebar.js"></script>
+<script>
+  (function () {
+    const list = document.getElementById("day-list");
+    const days = window.GLS_DAYS || [];
+    let html = '<div class="feature-grid">';
+    days.forEach((day) => {
+      html += `<a class="feature-card" href="${day.path}" data-day-link="${day.id}">
+        <span class="icon">🚀</span>
+        <h3>Day ${String(day.num).padStart(2, "0")}: ${day.title}</h3>
+        <p>${day.date}</p>
+      </a>`;
+    });
+    html += "</div>";
+    list.innerHTML = html;
+  })();
+</script>
+</body>
+</html>
