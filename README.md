@@ -1,5 +1,9 @@
 # GenAI Live Sessions
 
+[![Live site](https://img.shields.io/badge/live%20site-technaom.github.io-FFC93C)](https://technaom.github.io/genai-live-sessions/)
+
+🔗 **Live site:** https://technaom.github.io/genai-live-sessions/
+
 Day-by-day content for the GenAI live session series — each day is one chapter: what we covered, the links used, and the exact live-build content, so anyone who missed a session (or wants to revisit one) has everything in one place.
 
 This is a companion to [genai-for-everyone](https://github.com/TechNaom/genai-for-everyone) (the full structured course) — this repo tracks the live, day-to-day session series specifically: session links, setup steps, and the live prompts run on screen each day.
