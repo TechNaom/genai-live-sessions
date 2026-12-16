@@ -25,7 +25,7 @@
 
   function buildSidebarHtml(root, activeDay) {
     const days = window.GLS_DAYS || [];
-    let html = `<a href="${root}index.html" class="sidebar-brand">🚀 GenAI Live Sessions</a>`;
+    let html = `<a href="${root}index.html" class="sidebar-brand"><span class="ico ico-rocket" aria-hidden="true"></span> GenAI Live Sessions</a>`;
     html += `<span class="sidebar-subtitle">Day-by-day session content</span>`;
     html += `<ul class="sidebar-chapter-list">`;
     days.forEach((day) => {
