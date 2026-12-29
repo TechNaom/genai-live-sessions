@@ -34,3 +34,9 @@ genai-live-sessions/
 1. Pick a day from the table above.
 2. Read `session.md` for the full chapter — context, links, and step-by-step setup.
 3. Open `prompts.md` for the exact prompts to run yourself, in your own editor.
+
+## Follow me
+
+- Website: https://manoharpapasani.pages.dev
+- LinkedIn: https://www.linkedin.com/in/manohar-papasani-b89916aa/
+- GitHub: https://github.com/TechNaom
