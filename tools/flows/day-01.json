@@ -1,0 +1,354 @@
+{
+ "page": "sessions/day-01-genai-environment-setup/lesson.html",
+ "after": {
+  "install-vscode": [
+   {
+    "flow": {
+     "title": "From nothing to your first app",
+     "stops": [
+      {
+       "art": "computer",
+       "name": "Your computer",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "page",
+       "name": "VS Code",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "robot",
+       "name": "A helper",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "box",
+       "name": "A folder",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "mail",
+       "name": "A prompt",
+       "col": 3,
+       "lane": 1
+      },
+      {
+       "art": "yes",
+       "name": "It runs",
+       "col": 2,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "Empty",
+       "say": "You begin with your computer."
+      },
+      {
+       "at": 1,
+       "card": "The editor",
+       "say": "First comes the editor, VS Code. It is free."
+      },
+      {
+       "at": 2,
+       "card": "Copilot, Claude",
+       "say": "Into the editor comes an AI helper."
+      },
+      {
+       "at": 3,
+       "card": "genai-setup-day",
+       "say": "You open a folder. That is your project."
+      },
+      {
+       "at": 4,
+       "card": "Build me a game",
+       "say": "Then you write what you want."
+      },
+      {
+       "at": 5,
+       "card": "Guess: 50",
+       "say": "And a small game runs!"
+      }
+     ],
+     "tall": true
+    }
+   },
+   {
+    "pick": {
+     "q": "VS Code or Visual Studio? Which one do we need today?",
+     "options": [
+      "VS Code",
+      "Visual Studio"
+     ],
+     "right": 0,
+     "yes": "Yes. The small, free one. It runs on every computer.",
+     "no": "The other one is large, and only for Windows."
+    }
+   }
+  ],
+  "integrate-copilot": [
+   {
+    "flow": {
+     "title": "How Copilot helps",
+     "stops": [
+      {
+       "art": "person",
+       "name": "You type",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "robot",
+       "name": "Copilot",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "cloud",
+       "name": "Grey text",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "question",
+       "name": "Is it right?",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "yes",
+       "name": "Tab",
+       "col": 4,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "# reverse a word",
+       "say": "You type only a small note."
+      },
+      {
+       "at": 1,
+       "card": "Reads along",
+       "say": "Copilot reads what stands there."
+      },
+      {
+       "at": 2,
+       "card": "def reverse(s): ...",
+       "say": "It shows a suggestion in grey."
+      },
+      {
+       "at": 3,
+       "card": "Read it",
+       "say": "Read it first! Is that what you want?"
+      },
+      {
+       "at": 4,
+       "card": "Accepted",
+       "say": "Then press Tab, and it is yours."
+      }
+     ]
+    }
+   },
+   {
+    "pick": {
+     "q": "Grey text appears. Is it already in your file?",
+     "options": [
+      "Yes",
+      "No, only after Tab"
+     ],
+     "right": 1,
+     "yes": "Yes. It is only an offer.",
+     "no": "What happens if you keep typing?"
+    }
+   }
+  ],
+  "integrate-claude": [
+   {
+    "pick": {
+     "q": "Which one can go through several files of your project and change them?",
+     "options": [
+      "An assistant such as Claude Code",
+      "The grey suggestion"
+     ],
+     "right": 0,
+     "yes": "Yes. You give it a task, and it asks before it changes things.",
+     "no": "The grey text only helps where your cursor stands."
+    }
+   },
+   {
+    "pick": {
+     "q": "Your API key: where does it belong?",
+     "options": [
+      "Into the code, so that it works at once",
+      "Into a safe place, never into the code"
+     ],
+     "right": 1,
+     "yes": "Yes. Who has your key spends your money.",
+     "no": "And if you upload the code to GitHub?"
+    }
+   }
+  ],
+  "create-project": [
+   {
+    "pick": {
+     "q": "What makes a folder a project in VS Code?",
+     "options": [
+      "You open it",
+      "A special file"
+     ],
+     "right": 0,
+     "yes": "Yes. That is all.",
+     "no": "Is there a wizard for it?"
+    }
+   }
+  ],
+  "live-prompts": [
+   {
+    "flow": {
+     "title": "From a prompt to an app that is right",
+     "stops": [
+      {
+       "art": "mail",
+       "name": "Your prompt",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "robot",
+       "name": "The AI writes",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "question",
+       "name": "You try it",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "yes",
+       "name": "Now it is right",
+       "col": 3,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0,
+       1
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "A guessing game",
+       "say": "You write what you want, how it should behave, and when it is done."
+      },
+      {
+       "at": 1,
+       "card": "First draft",
+       "say": "The AI writes the first draft."
+      },
+      {
+       "at": 2,
+       "card": "I type: abc",
+       "say": "You try it, and type letters where a number should be. Oh, it crashes!"
+      },
+      {
+       "at": 0,
+       "card": "Letters too!",
+       "say": "So you say it more exactly: letters must not break it."
+      },
+      {
+       "at": 1,
+       "card": "Second draft",
+       "say": "The AI writes again."
+      },
+      {
+       "at": 2,
+       "card": "abc again",
+       "say": "You try the same thing once more."
+      },
+      {
+       "at": 3,
+       "card": "A number, please",
+       "say": "Now it kindly asks for a number."
+      }
+     ]
+    }
+   },
+   {
+    "pick": {
+     "q": "The first draft runs at once. Is it finished?",
+     "options": [
+      "Yes, it runs",
+      "Try strange things first"
+     ],
+     "right": 1,
+     "yes": "Yes. Nothing, letters, a huge number. That is where the mistakes hide.",
+     "no": "What if somebody types nothing at all?"
+    }
+   }
+  ]
+ }
+}

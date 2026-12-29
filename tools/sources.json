@@ -1,0 +1,58 @@
+{
+ "links": {
+  "copilot": [
+   "https://docs.github.com/en/copilot/get-started/quickstart",
+   "Copilot",
+   "Quickstart for GitHub Copilot",
+   "GitHub"
+  ],
+  "vscode": [
+   "https://code.visualstudio.com/docs/getstarted/overview",
+   "Visual Studio Code",
+   "Visual Studio Code: first steps",
+   "Microsoft"
+  ],
+  "ccvs": [
+   "https://code.claude.com/docs/en/vs-code",
+   "VS Code",
+   "Claude Code in VS Code",
+   "Anthropic"
+  ],
+  "promptg": [
+   "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
+   "Prompt engineering",
+   "How to write good prompts",
+   "Anthropic"
+  ],
+  "ghkeys": [
+   "https://docs.github.com/en/code-security/concepts/secret-security/about-secret-scanning",
+   "secret scanning",
+   "What happens to keys on GitHub",
+   "GitHub"
+  ]
+ },
+ "lessons": {
+  "01": [
+   [
+    "vscode",
+    "The guide of the editor itself."
+   ],
+   [
+    "copilot",
+    "The first suggestion, step by step."
+   ],
+   [
+    "ccvs",
+    "How Claude works inside the editor."
+   ],
+   [
+    "promptg",
+    "What, how, and when it is done."
+   ],
+   [
+    "ghkeys",
+    "Why a key never belongs in the code."
+   ]
+  ]
+ }
+}
